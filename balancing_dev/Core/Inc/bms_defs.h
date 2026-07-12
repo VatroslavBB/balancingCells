@@ -15,10 +15,11 @@
 /* The LTC6811-2 answers READ commands (RDCV/RDAUX/RDCFG) only when addressed;
  * broadcast reads go unanswered (bus idles 0xFF -> c_codes 0xFFFF). Broadcast
  * is still fine for writes/commands (WRCFG/ADCV/...). The bench module is
- * strapped to address 6 (found by ltc_link_probe, see g_probePecOkMask);
- * the boot probe re-discovers the address each reset and updates g_slaveAddr,
- * so a re-strapped module keeps working without a rebuild. */
-#define SLAVE_ADDR_DEFAULT   6
+ * strapped to address 5 (A0..A3 = 1,0,1,0 -> 0b0101; found by ltc_link_probe,
+ * see g_probePecOkMask); the boot probe re-discovers the address each reset
+ * and updates g_slaveAddr, so a re-strapped module keeps working without a
+ * rebuild. */
+#define SLAVE_ADDR_DEFAULT   5
 extern volatile uint8_t g_slaveAddr;   /* defined in main.c, set by ltc_link_probe */
 
 /* Single-module register image — defined in main.c */
