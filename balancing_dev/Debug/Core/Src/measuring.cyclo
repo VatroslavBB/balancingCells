@@ -1,0 +1,5 @@
+../Core/Src/measuring.c:23:16:cells_in_ic	2
+../Core/Src/measuring.c:28:6:measureAllVoltages	5
+../Core/Src/measuring.c:69:13:mux_settle_delay	3
+../Core/Src/measuring.c:82:6:measureAllTemperatures	4
+../Core/Src/measuring.c:137:7:CellData_NtcToDegree	3

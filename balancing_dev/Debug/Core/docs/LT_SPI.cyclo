@@ -1,0 +1,7 @@
+../Core/docs/LT_SPI.c:15:6:LTC6811_Initialize	2
+../Core/docs/LT_SPI.c:46:6:cs_low	1
+../Core/docs/LT_SPI.c:52:6:cs_high	1
+../Core/docs/LT_SPI.c:57:6:spi_write	2
+../Core/docs/LT_SPI.c:65:6:spi_write_array	4
+../Core/docs/LT_SPI.c:79:6:spi_write_read	7
+../Core/docs/LT_SPI.c:102:9:spi_read_byte	2

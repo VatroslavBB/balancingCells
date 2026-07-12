@@ -1,0 +1,12 @@
+../Core/Src/balancing.c:22:16:cells_in_ic	16	static
+../Core/Src/balancing.c:29:16:code_idx	16	static
+../Core/Src/balancing.c:34:14:cell_v	24	static
+../Core/Src/balancing.c:39:13:cell_v_plausible	16	static
+../Core/Src/balancing.c:48:7:pack_max_cell_v	24	static
+../Core/Src/balancing.c:64:7:pack_min_cell_v	24	static
+../Core/Src/balancing.c:80:7:pack_delta_mv	16	static
+../Core/Src/balancing.c:86:7:balance_floor_v	16	static
+../Core/Src/balancing.c:94:10:balance_target_mv	16	static
+../Core/Src/balancing.c:106:13:balance_write_config	16	static
+../Core/Src/balancing.c:114:13:balance_load_mask	88	static
+../Core/Src/balancing.c:175:6:Balance_Apply	8	static

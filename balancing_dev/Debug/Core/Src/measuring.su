@@ -1,0 +1,5 @@
+../Core/Src/measuring.c:23:16:cells_in_ic	16	static
+../Core/Src/measuring.c:28:6:measureAllVoltages	24	static
+../Core/Src/measuring.c:69:13:mux_settle_delay	16	static
+../Core/Src/measuring.c:82:6:measureAllTemperatures	32	static
+../Core/Src/measuring.c:137:7:CellData_NtcToDegree	32	static
